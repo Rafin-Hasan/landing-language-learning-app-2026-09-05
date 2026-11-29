@@ -1,5 +1,7 @@
 # Lingo Loop
 
+**Live demo:** https://rafin-hasan.github.io/landing-language-learning-app-2026-09-05/
+
 A single-page landing site (React + Vite + Tailwind CSS) for the topic **Language Learning App**.
 
 ## Run locally
